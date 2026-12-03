@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="app.js"></script>
+    <title>Checkpoint - Quiz</title>
+  </head>
+  <body>
+    <header class="header">
+      <p class="header__title"><span class="square"></span>CHECKPOINT</p>
+    </header>
+    <main class="quiz">
+      <h1 class="quiz__title">Sprawdź swój gamingowy refleks.</h1>
+      <p class="quiz__sub-title">8 pytań. Jedna poprawna odpowiedź w każdym.</p>
+
+      <div class="quiz__card">
+        <div class="quiz__card-score">
+          <div class="quiz__card-question-wrapper">
+            <p class="quiz__card-question-counts">
+              Pytanie <span class="quiz__card-question-count">1</span> z
+              <span class="quiz__card-question-length">8</span>
+            </p>
+            <p class="quiz__card-points">
+              Punkty: <span class="quiz__card-point">0</span>
+            </p>
+          </div>
+          <progress value="1" max="8" aria-label="Postęp quizu"></progress>
+        </div>
+
+        <h2 class="quiz__card-question">
+          Co zbierasz jako walutę w klasycznych grach Super Mario?
+        </h2>
+        <div class="quiz__card-answer-wrapper">
+          <button class="quiz__card-button" type="button">Monety</button>
+          <button class="quiz__card-button" type="button">Pierścienie</button>
+          <button class="quiz__card-button" type="button">Kryształy</button>
+          <button class="quiz__card-button" type="button">Gwiazdy</button>
+        </div>
+        <p class="quiz__card-sub-text">Wybierz jedną odpowiedź</p>
+        <button class="quiz__card-next-question" type="button" disabled>
+          Następne pytanie
+        </button>
+      </div>
+    </main>
+  </body>
+</html>
