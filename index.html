@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="styles.css" />
-    <script defer src="app.js"></script>
+    <script type="module" src="app.js"></script>
     <title>Checkpoint - Quiz</title>
   </head>
   <body>
@@ -53,10 +53,28 @@
           </button>
         </div>
         <p class="quiz__card-sub-text">Wybierz jedną odpowiedź</p>
-        <button class="quiz__card-next-question" type="button">
+        <button class="quiz__card-next-question" type="button" disabled>
           Następne pytanie
         </button>
       </div>
+      <section class="quiz__result" hidden aria-labelledby="result-title">
+        <h2 class="quiz__result-title" id="result-title" tabindex="-1">
+          Quiz ukończony
+        </h2>
+
+        <div class="quiz__result-score">
+          <p class="quiz__result-value">
+            <span class="quiz__result-points">0</span>
+            /
+            <span class="quiz__result-total">8</span>
+          </p>
+          <p class="quiz__result-description">Poprawne odpowiedzi</p>
+        </div>
+
+        <button class="quiz__result-restart" type="button">
+          Zagraj ponownie
+        </button>
+      </section>
     </main>
   </body>
 </html>

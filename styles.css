@@ -213,6 +213,77 @@ progress {
   color: var(--wrong-answer-border-text-color);
   border: solid 1px var(--wrong-answer-border-text-color);
 }
+.quiz__result {
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 20px;
+  text-align: center;
+  background-color: var(--card-color);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+}
+
+.quiz__result-title {
+  margin-bottom: 24px;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.quiz__result-score {
+  margin-bottom: 24px;
+  padding: 16px;
+  background-color: var(--result-field-background-color);
+  border-radius: 10px;
+}
+
+.quiz__result-value {
+  color: var(--accent-color);
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.quiz__result-description {
+  color: var(--secondary-text-color);
+  font-size: 16px;
+}
+
+.quiz__result-restart {
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 24px;
+  color: var(--active-button-text-color);
+  background-color: var(--accent-color);
+  border: 0;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.quiz__result-restart:hover:not(:disabled) {
+  background-color: var(--active-button-hover-color);
+}
+
+.quiz__result-restart:focus-visible {
+  outline: 3px solid var(--focus-color);
+  outline-offset: 3px;
+}
+
+@media (min-width: 700px) {
+  .quiz__result {
+    padding: 32px;
+  }
+
+  .quiz__result-title {
+    font-size: 28px;
+  }
+
+  .quiz__result-value {
+    font-size: 56px;
+  }
+}
 
 @media (min-width: 700px) {
   .header {
